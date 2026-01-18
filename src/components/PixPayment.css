@@ -1,0 +1,147 @@
+.pix-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.pix-container {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.pix-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.pix-header h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.pix-close {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #666;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+}
+
+.pix-content {
+  padding: 24px 20px;
+}
+
+.pix-qrcode {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.pix-qrcode img {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+}
+
+.pix-instructions {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.pix-instructions p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.pix-code {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.pix-code input {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  background: #fafafa;
+  color: #333;
+  font-family: monospace;
+}
+
+.pix-copy-btn {
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  background: #1a1a1a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.pix-copy-btn:active {
+  background: #000;
+  transform: translateY(1px);
+}
+
+.pix-copy-btn.copied {
+  background: #00a000;
+}
+
+.pix-expiration {
+  text-align: center;
+  font-size: 13px;
+  color: #999;
+}
+
+@media (max-width: 480px) {
+  .pix-overlay {
+    padding: 0;
+  }
+
+  .pix-container {
+    border-radius: 0;
+    max-width: 100%;
+    min-height: 100vh;
+  }
+
+  .pix-qrcode img {
+    max-width: 180px;
+  }
+
+  .pix-code {
+    flex-direction: column;
+  }
+
+  .pix-copy-btn {
+    width: 100%;
+  }
+}

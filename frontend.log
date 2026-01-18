@@ -1,0 +1,24 @@
+
+> frontend@0.0.0 dev
+> vite
+
+
+  VITE v7.3.1  ready in 269 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:37:59 PM [vite] (client) hmr update /src/index.css, /src/contexts/AuthContext.jsx, /src/pages/BuilderListMantine.jsx, /src/pages/BuilderPageMantine.jsx, /src/pages/BuilderGateways.jsx, /src/pages/BuilderIntegrations.jsx, /src/pages/PublicCheckout.jsx
+11:37:59 PM [vite] (client) hmr invalidate /src/contexts/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:37:59 PM [vite] (client) hmr update /src/App.jsx, /src/pages/LoginPage.jsx, /src/pages/RegisterPage.jsx, /src/components/PrivateRoute.jsx
+11:41:18 PM [vite] (client) hmr update /src/contexts/AuthContext.jsx, /src/index.css
+11:41:18 PM [vite] (client) hmr invalidate /src/contexts/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:41:18 PM [vite] (client) hmr update /src/App.jsx, /src/pages/LoginPage.jsx, /src/pages/RegisterPage.jsx, /src/components/PrivateRoute.jsx
+11:41:26 PM [vite] (client) hmr update /src/contexts/AuthContext.jsx, /src/index.css
+11:41:27 PM [vite] (client) hmr invalidate /src/contexts/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:41:27 PM [vite] (client) hmr update /src/App.jsx, /src/pages/LoginPage.jsx, /src/pages/RegisterPage.jsx, /src/components/PrivateRoute.jsx
+11:41:34 PM [vite] (client) hmr update /src/contexts/AuthContext.jsx, /src/index.css
+11:41:35 PM [vite] (client) hmr invalidate /src/contexts/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:41:35 PM [vite] (client) hmr update /src/App.jsx, /src/pages/LoginPage.jsx, /src/pages/RegisterPage.jsx, /src/components/PrivateRoute.jsx
+12:00:44 AM [vite] (client) hmr update /src/index.css, /src/contexts/AuthContext.jsx, /src/pages/BuilderListMantine.jsx, /src/pages/BuilderPageMantine.jsx, /src/pages/BuilderGateways.jsx, /src/pages/BuilderIntegrations.jsx, /src/pages/PublicCheckout.jsx
+12:00:44 AM [vite] (client) hmr invalidate /src/contexts/AuthContext.jsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+12:00:44 AM [vite] (client) hmr update /src/App.jsx, /src/pages/LoginPage.jsx, /src/pages/RegisterPage.jsx, /src/components/PrivateRoute.jsx
